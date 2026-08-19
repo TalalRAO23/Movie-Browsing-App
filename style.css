@@ -1,0 +1,61 @@
+body{
+    background-color: black;
+}
+
+.app-head {
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+.app-head h1{
+    margin-left: 25px;
+    color: white;
+}
+#loadBtn{
+    margin-right: 25px;
+    padding: 10px 25px;
+    border-radius: 15px;
+    background-color: crimson;
+    transition: 0.5s;
+    color: white;
+}
+
+#loadBtn:hover{
+    cursor: pointer;
+    background-color: rgb(198, 48, 78);
+    color: black;
+}
+
+.movie-list{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.movie-card {
+flex: 0 1 220px;
+background: #ffffff;
+border-radius: 10px;
+padding: 16px;
+box-shadow: 0 5px 14px rgba(255, 255, 255, 0.919);
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+}
+
+.movie-card img{
+    height: 200px;
+    width: 145px;
+}
+
+.movie-card h3{
+    margin: 10px 0 5px;
+}
+
+.movie-card p{
+    margin: 4px 0;
+}
